@@ -12,7 +12,7 @@
 * [Talk Arcades](http://gamemarket.talkarcades.com/)
 * [ZuperAds](http://zuperads.co/)?
 
-## HTML5 Games for your Website
+## HTML5 Games
 * [Clay.io](http://clay.io/)
 * [HTML5 Games](http://html5games.com/)
 * [Famobi](http://famobi.com/)
