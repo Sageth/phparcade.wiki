@@ -16,9 +16,11 @@
 * [Clay.io](http://clay.io/)
 * [HTML5 Games](http://html5games.com/)
 * [Famobi](http://famobi.com/)
+* [FGL.com](https://www.fgl.com/browse_games.php?view=shop)
 * [Soft Games](http://www.softgames.de/publishers/)
 * [Spil Games](http://www.spilgames.com/)
 * [Talk Arcades](http://gamemarket.talkarcades.com/)
 
 ## Licensed Games
 * [Big Leap Games](http://bigleapgames.com/)
+* [FGL.com](https://www.fgl.com/browse_games.php?view=shop)
