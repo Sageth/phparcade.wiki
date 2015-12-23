@@ -1,6 +1,6 @@
-# Where to get games #
+# Where to get games for your website #
 
-## Flash
+## Flash Games
 * [2 Player Games](http://www.twoplayergames.org/)
 * [Armor Games](http://armorgames.com/free-website-games)
 * [Big Leap Games](http://bigleapgames.com/)
@@ -8,10 +8,17 @@
 * [Flash Distribution](http://flashgamedistribution.com/gamersafe)
 * [Free Games for Your Website](http://www.freegamesforyourwebsite.com/)
 * [Kongregate](http://www.kongregate.com/games_for_your_site)
-* [Talk Arcade](http://www.talkarcades.com/gamefeed.php)
+* [Talk Arcades](http://www.talkarcades.com/gamefeed.php)
+* [Talk Arcades](http://gamemarket.talkarcades.com/)
 * [ZuperAds](http://zuperads.co/)?
 
-## HTML5
+## HTML5 Games for your Website
+* [Clay.io](http://clay.io/)
 * [HTML5 Games](http://html5games.com/)
 * [Famobi](http://famobi.com/)
+* [Soft Games](http://www.softgames.de/publishers/)
 * [Spil Games](http://www.spilgames.com/)
+* [Talk Arcades](http://gamemarket.talkarcades.com/)
+
+## Licensed Games
+* [Big Leap Games](http://bigleapgames.com/)
