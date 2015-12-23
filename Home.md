@@ -8,7 +8,8 @@
 * [Official Facebook for phpArcade](https://www.facebook.com/PHPArcade-271750579558482/)
 
 # Helpful Ideas #
-* [Bing/Yahoo Site Explorer](http://www.bing.com/toolbox/webmaster)
-* [Alexa Verification](http://www.alexa.com/siteinfo/)
-* [Compete](https://siteanalytics.compete.com/)
 * [AboutUs.org](http://www.aboutus.org/)
+* [Alexa Verification](http://www.alexa.com/siteinfo/phparcade.com)
+* [Bing/Yahoo Site Explorer](http://www.bing.com/toolbox/webmaster)
+* [Compete](https://www.compete.com/)
+* [Google Webmasters](https://www.google.com/webmasters)
