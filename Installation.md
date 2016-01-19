@@ -13,18 +13,23 @@ $ find /var/www/phpArcade -type f -print0 | xargs -0 chmod 644 #Changes files to
 ```
 
 # Example Site Configuration #
-## Here is what a basic phpArcade.php config page will look like and would be set up one level above /path/to/site ##
+## Here is what a basic phpArcade.ini config file will look like and would be set up one level above /path/to/site ##
 (e.g. if your site is in /var/www/phpArcade/, then your config file would be one level up at /var/www/phpArcade.php)
 
 ```
-<?php
-$cfg['aeskey'] = "EnterRandomCharactersHere";  //Currently not used. Longer is better, once re-implemented
-$cfg['gmailpassword'] = "gmailpassword"; //GMail Password
-$cfg['sqldb'] = 'database'; //SQL Credentials
-$cfg['sqlhost'] = 'localhost'; //SQL Credentials
-$cfg['sqlpass'] = 'password'; //SQL Credentials
-$cfg['sqluser'] = 'user'; //SQL Credentials
-?>
+[database]
+driver = mysql
+host = localhost
+port = 3306
+pass = dbpassword
+schema = dbschema
+user = dbuser
+
+[mail]
+gmailpassword = gmailpassword
+
+[aes]
+aeskey = randomcharacters
 ```
 
 # Example nginX Site Configuration #
