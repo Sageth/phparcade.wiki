@@ -17,19 +17,23 @@ $ find /var/www/phpArcade -type f -print0 | xargs -0 chmod 644 #Changes files to
 (e.g. if your site is in /var/www/phpArcade/, then your config file would be one level up at /var/www/phpArcade.php)
 
 ```
+[environment]
+; Values are either "Production" or "Test"
+state = "Production"
+
 [database]
-driver = mysql
-host = localhost
-port = 3306
-pass = dbpassword
-schema = dbschema
-user = dbuser
+driver = "mysql"
+host = "localhost"
+port = "3306"
+pass = "dbpassword"
+schema = "dbschema"
+user = "dbuser"
 
 [mail]
-gmailpassword = gmailpassword
+gmailpassword = "gmailpassword"
 
 [aes]
-aeskey = randomcharacters
+aeskey = "randomcharacters"
 ```
 
 # Example nginX Site Configuration #
