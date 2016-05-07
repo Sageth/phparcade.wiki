@@ -79,6 +79,7 @@ server {
 	rewrite ^/game/(\d+)/arcade/gamedata/(.*)$ /arcade/gamedata/$2 last;
 	rewrite ^/play/arcade/(.*)$ /arcade/$1 last;
 	rewrite ^/(.*).html$ /index.php?params=$1 last;
+        rewrite ^/robots.txt$ /robots.php last;
     }
 }
 ```
