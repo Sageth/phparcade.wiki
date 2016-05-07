@@ -21,4 +21,4 @@ $ cp /usr/share/doc/glibc-common-2.17/gai.conf /etc/gai.conf
 Find the line above for precedence and uncomment it. 
 
 ## "Feature XYZ isn't working!" or "I get an error when I do this!"
-Post a bug report and I'll do my best to help. 
+Post a [bug report](https://github.com/Sageth/phpArcade/issues) and I'll do my best to help. 
