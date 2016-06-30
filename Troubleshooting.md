@@ -6,7 +6,7 @@ $ git pull
 ```
 ## How do I find out if my permissions are right? ##
 ```
-$ namei -om /var/www/phpArcade
+$ namei -om /www/phpArcade
 ```
 
 ## I'm on Digital Ocean and SMTP isn't working
