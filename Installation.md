@@ -4,6 +4,11 @@
 ```
 $ git clone https://sageth@bitbucket.org/sageth/phparcade.git
 ```
+or
+```
+$ git clone https://Sageth@gitlab.com/Sageth/phparcade.git
+```
+
 2. Read usercfg.php and follow the instructions. Save the file.
 3. Change permissions.  Depending on your setup, this will be different, however, assuming you installed in /var/www/ you would do something like:
 ```
@@ -68,7 +73,9 @@ server {
     # Removes trailing slashes (prevents SEO duplicate content issues)
     if (!-d $request_filename) {rewrite ^/(.+)/$ /$1 permanent;}
 
-    location / {try_files $uri $uri/ @gss;}
+    location / {
+        try_files $uri $uri/ @phparcade;
+    }
 
     ##### IF YOU'RE A PHP FILE, PROCESS IT #####
     location ~* \.php$ {
@@ -78,13 +85,14 @@ server {
 	fastcgi_pass   unix:/var/run/php-fcgi.pid;
     }
 
-    location @gss {
-	#Rewrite the games
-	rewrite ^/game/(.*)/(.*)\.php$ /index.php?act=Arcade&do=newscore last;
-	rewrite ^/play/index.php$ /index.php?act=Arcade&do=newscore last;
-	rewrite ^/game/([0-9]+)/arcade/gamedata/(.*)$ /arcade/gamedata/$2 last;
-	rewrite ^/play/arcade/(.*)$ /arcade/$1 last;
-	rewrite ^/(.*).html$ /index.php?params=$1 last;
+    location @phparcade {
+        limit_except GET POST {deny all;}
+        #Rewrite the games
+        rewrite ^/game/(.*)/(.*)\.php$ /index.php?act=Arcade&do=newscore last;
+        rewrite ^/play/index.php$ /index.php?act=Arcade&do=newscore last;
+        rewrite ^/game/([0-9]+)/arcade/gamedata/(.*)$ /arcade/gamedata/$2 last;
+        rewrite ^/play/arcade/(.*)$ /arcade/$1 last;
+        rewrite ^/(.*).html$ /index.php?params=$1 last;
         rewrite ^/robots.txt$ /robots.php last;
     }
 }
