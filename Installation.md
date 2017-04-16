@@ -12,6 +12,12 @@ $ find /var/www/phpArcade -type d -print0 | xargs -0 chmod 755 #Changes director
 $ find /var/www/phpArcade -type f -print0 | xargs -0 chmod 644 #Changes files to 644
 ```
 
+Next you must install the dependencies.  The easiest way is with composer.  Assuming you already have composer installed on your system, you just need to run:
+```
+$ composer install
+```
+
+
 # Example Site Configuration #
 ## Here is what a basic phpArcade.ini config file will look like and would be set up one level above /path/to/site ##
 (e.g. if your site is in /var/www/phpArcade/, then your config file would be one level up at /var/www/phpArcade.php)
@@ -76,7 +82,7 @@ server {
 	#Rewrite the games
 	rewrite ^/game/(.*)/(.*)\.php$ /index.php?act=Arcade&do=newscore last;
 	rewrite ^/play/index.php$ /index.php?act=Arcade&do=newscore last;
-	rewrite ^/game/(\d+)/arcade/gamedata/(.*)$ /arcade/gamedata/$2 last;
+	rewrite ^/game/([0-9]+)/arcade/gamedata/(.*)$ /arcade/gamedata/$2 last;
 	rewrite ^/play/arcade/(.*)$ /arcade/$1 last;
 	rewrite ^/(.*).html$ /index.php?params=$1 last;
         rewrite ^/robots.txt$ /robots.php last;
