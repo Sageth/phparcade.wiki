@@ -17,7 +17,7 @@ $ find /var/www/phpArcade -type d -print0 | xargs -0 chmod 755 #Changes director
 $ find /var/www/phpArcade -type f -print0 | xargs -0 chmod 644 #Changes files to 644
 ```
 
-Next you must install the dependencies.  The easiest way is with composer.  Assuming you already have composer installed on your system, you just need to run:
+4. Next you must install the dependencies.  The easiest way is with composer.  Assuming you already have composer installed on your system, you just need to run:
 ```
 $ composer install
 ```
