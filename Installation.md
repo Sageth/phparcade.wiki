@@ -25,12 +25,12 @@ $ composer install
 
 # Example Site Configuration #
 ## Here is what a basic phpArcade.ini config file will look like and would be set up one level above /path/to/site ##
-(e.g. if your site is in /var/www/phpArcade/, then your config file would be one level up at /var/www/phpArcade.ini)
+(e.g. if your site is in /var/www/phpArcade/, then your config file would be one level up at /var/www/phpArcade.ini).  **Please note that phpArcade.ini is case-sensitive**
 
 ```
 [environment]
-; Values are either "Production" or "Dev"
-state = "Production"
+; Values are either "prod" or "dev"
+state = "prod"
 
 [database]
 driver = "mysql"
@@ -41,9 +41,11 @@ schema = "dbschema"
 user = "dbuser"
 
 [mail]
+;used for sending emails via gmail
 gmailpassword = "gmailpassword"
 
 [aes]
+;future feature
 aeskey = "randomcharacters"
 ```
 
