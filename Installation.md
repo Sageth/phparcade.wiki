@@ -25,11 +25,11 @@ $ composer install
 
 # Example Site Configuration #
 ## Here is what a basic phpArcade.ini config file will look like and would be set up one level above /path/to/site ##
-(e.g. if your site is in /var/www/phpArcade/, then your config file would be one level up at /var/www/phpArcade.php)
+(e.g. if your site is in /var/www/phpArcade/, then your config file would be one level up at /var/www/phpArcade.ini)
 
 ```
 [environment]
-; Values are either "Production" or "Test"
+; Values are either "Production" or "Dev"
 state = "Production"
 
 [database]
