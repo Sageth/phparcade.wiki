@@ -24,8 +24,9 @@ $ composer install
 
 
 # Example Site Configuration #
+**Please note that phpArcade.ini is case-sensitive and must be readable by your web user**
 ## Here is what a basic phpArcade.ini config file will look like and would be set up one level above /path/to/site ##
-(e.g. if your site is in /var/www/phpArcade/, then your config file would be one level up at /var/www/phpArcade.ini).  **Please note that phpArcade.ini is case-sensitive**
+(e.g. if your site is in /var/www/phpArcade/, then your config file would be one level up at /var/www/phpArcade.ini).  
 
 ```
 [environment]
