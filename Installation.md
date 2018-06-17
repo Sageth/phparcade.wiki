@@ -50,8 +50,10 @@ gmailpassword = "gmailpassword"
 aeskey = "randomcharacters"
 
 [webhooks]
+;used for notifications in high scores to Discord or other service that has webhooks
+;dev url is used for local testing
 highscoreURI = "<WEBHOOK URI>"
-
+highscoreURI_Dev = "<DEV_WEBHOOK_URI>"
 ```
 
 # Example nginX Site Configuration #
