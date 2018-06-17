@@ -48,6 +48,10 @@ gmailpassword = "gmailpassword"
 [aes]
 ;future feature
 aeskey = "randomcharacters"
+
+[webhooks]
+highscoreURI = "<WEBHOOK URI>"
+
 ```
 
 # Example nginX Site Configuration #
