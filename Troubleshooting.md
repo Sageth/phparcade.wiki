@@ -21,7 +21,7 @@ echo "precedence ::ffff:0:0/96   100" >> /etc/gai.conf
 ## "Feature XYZ isn't working!" or "I get an error when I do this!"
 Post a [bug report](https://github.com/Sageth/phpArcade/issues) and I'll do my best to help. 
 
-** Helpful Queries**
+## Helpful Queries
 ```mysql
       -- Scores in the champs table for which there are no matching scores in the scores table
         SELECT * FROM phparcade.games_champs gc
