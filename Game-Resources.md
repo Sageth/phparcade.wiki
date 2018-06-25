@@ -5,7 +5,6 @@
 * [Armor Games](http://armorgames.com/free-website-games)
 * [Big Leap Games](http://bigleapgames.com/)
 * [FGL.com](https://www.fgl.com/browse_games.php?view=shop)
-* [Flash Distribution](http://flashgamedistribution.com/gamersafe)
 * [Free Games for Your Website](http://www.freegamesforyourwebsite.com/)
 * [Kongregate](http://www.kongregate.com/games_for_your_site)
 
@@ -13,11 +12,8 @@
 * [Clay.io](http://clay.io/)
 * [HTML5 Games](http://html5games.com/)
 * [Famobi](http://famobi.com/)
-* [FGL.com](https://www.fgl.com/browse_games.php?view=shop)
 * [Soft Games](http://www.softgames.de/publishers/)
 * [Spil Games](http://www.spilgames.com/)
-* [Talk Arcades](http://gamemarket.talkarcades.com/)
 
 ## Licensed Games
 * [Big Leap Games](http://bigleapgames.com/)
-* [FGL.com](https://www.fgl.com/browse_games.php?view=shop)
