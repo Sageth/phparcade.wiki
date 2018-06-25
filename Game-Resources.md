@@ -8,9 +8,6 @@
 * [Flash Distribution](http://flashgamedistribution.com/gamersafe)
 * [Free Games for Your Website](http://www.freegamesforyourwebsite.com/)
 * [Kongregate](http://www.kongregate.com/games_for_your_site)
-* [Talk Arcades](http://www.talkarcades.com/gamefeed.php)
-* [Talk Arcades](http://gamemarket.talkarcades.com/)
-* [ZuperAds](http://zuperads.co/)?
 
 ## HTML5 Games
 * [Clay.io](http://clay.io/)
