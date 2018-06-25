@@ -61,14 +61,14 @@ highscoreURI_Dev = "<DEV_WEBHOOK_URI>"
 ```
 server {
   listen	80;
-  server_name  example.com;
+  server_name   example.com;
 
   #Redirects http://example.com to http://www.example.com
   rewrite ^/(.*) http://www.example.com/$1 permanent;
 }
 server {
     server_name www.example.com;
-    access_log /var/www/logs/example.com/access.log main;
+    access_log  /var/www/logs/example.com/access.log main;
     error_log  	/var/www/logs/example.com/error.log debug;
     root        /var/www/example.com/;
     index       index.php;
@@ -83,24 +83,24 @@ server {
     if (!-d $request_filename) {rewrite ^/(.+)/$ /$1 permanent;}
 
     location / {
+        limit_except GET POST {deny all;}
         try_files $uri $uri/ @phparcade;
     }
 
     ##### IF YOU'RE A PHP FILE, PROCESS IT #####
-    location ~* \.php$ {
-        include /etc/nginx/conf.d/conf/fastcgi.conf;
-	try_files $uri $uri/ /index.php =404;
-	location ~ \..*/.*\.php$ {return 404;}
-	fastcgi_pass   unix:/var/run/php-fcgi.pid;
+    location ~ [^/]\.php(/|$) {
+        limit_except GET POST {deny all;}
+        include /etc/nginx/conf.d/fastcgi.conf;
+        try_files $uri $uri/ /index.php =404;
+        location ~ \..*/.*\.php$ {return 404;}
+        fastcgi_pass   unix:/var/run/php-fcgi.pid;
     }
 
     location @phparcade {
         limit_except GET POST {deny all;}
         #Rewrite the games
         rewrite ^/game/(.*)/(.*)\.php$ /index.php?act=Arcade&do=newscore last;
-        rewrite ^/play/index.php$ /index.php?act=Arcade&do=newscore last;
         rewrite ^/game/([0-9]+)/arcade/gamedata/(.*)$ /arcade/gamedata/$2 last;
-        rewrite ^/play/arcade/(.*)$ /arcade/$1 last;
         rewrite ^/(.*).html$ /index.php?params=$1 last;
         rewrite ^/robots.txt$ /robots.php last;
     }
