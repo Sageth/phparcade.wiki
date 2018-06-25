@@ -11,5 +11,4 @@
 * [AboutUs.org](http://www.aboutus.org/)
 * [Alexa Verification](http://www.alexa.com/siteinfo/phparcade.com)
 * [Bing/Yahoo Site Explorer](http://www.bing.com/toolbox/webmaster)
-* [Compete](https://www.compete.com/)
 * [Google Webmasters](https://www.google.com/webmasters)
